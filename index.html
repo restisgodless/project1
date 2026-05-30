@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceTour - Путешествия к звездам</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">🚀 SpaceTour</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active-link">Главная</a></li>
+                <li><a href="ourtours.html">Наши туры</a></li>
+                <li><a href="404page.html">О нас</a></li>
+                <li><a href="#booking">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg-wrapper">
+                <img src="realistic-galaxy-background_23-2148977879.avif" alt="Космическое пространство" class="hero-bg-img">
+            </div>
+            <div class="hero-content">
+                <h1>Открой для себя Вселенную</h1>
+                <p>Эксклюзивные туры на Марс, Луну и кольца Сатурна с комфортом бизнес-класса.</p>
+                <a href="#booking" class="btn">Забронировать полет</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Почему выбирают нас?</h2>
+            <div class="features-grid">
+                <article class="features-card">
+                    <img src="82d70dfa14a23a3b0e44628571ce65ef.jpg" alt="Безопасные космические полеты">
+                    <h3>Безопасные полеты</h3>
+                    <p>Наши корабли проходят 100% проверку перед каждым стартом.</p>
+                </article>
+                <article class="features-card">
+                    <img src="5b04a43413c213020cd95fa70f5df4d3.jpg" alt="Космические гиды">
+                    <h3>Лучшие гиды</h3>
+                    <p>Опытные космонавты проведут экскурсии по самым красивым кратерам.</p>
+                </article>
+                <article class="features-card">
+                    <img src="i-_11_.png" alt="Панорамный вид на космос">
+                    <h3>Вид на миллион</h3>
+                    <p>Иллюминаторы с панорамным обзором на 360 градусов.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="booking" class="booking-section">
+            <h2>Оставить заявку на тур</h2>
+            <form class="booking-form" onsubmit="
+                event.preventDefault(); 
+                const select = this.querySelector('select');
+                const destination = select.options[select.selectedIndex].text;
+                alert(`Заявка успешно отправлена! Пункт назначения: ${destination}`);
+            ">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="E-mail" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="" disabled selected>Выберите пункт назначения</option>
+                        <option value="moon">Лунный экспресс</option>
+                        <option value="mars">Марсианские хроники</option>
+                        <option value="saturn">Кольца Сатурна</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-submit">Улететь в космос</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 SpaceTour. Все права защищены космическим правом.</p>
+    </footer>
+</body>
+</html>
